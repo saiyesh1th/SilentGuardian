@@ -10,8 +10,13 @@ def main():
     
     # 2. Load Physiology (WESAD)
     # Note: Use ['S2'] for testing. Use ['S2', 'S3', 'S4'...] for full run.
-    try:
-        physio_stress, physio_base = load_wesad_pool(subjects=['S2'])
+    try:  
+        # physio_stress, physio_base = load_wesad_pool(subjects=['S2'])
+        subjects = [
+        'S2','S3','S4','S5','S6','S7','S8',
+        'S9','S10','S11','S13','S14','S15','S16','S17']
+        physio_stress, physio_base = load_wesad_pool(subjects=subjects)
+
         if physio_stress.empty or physio_base.empty:
             print("❌ Error: WESAD pool is empty. Check your .pkl files.")
             return
