@@ -1,0 +1,8 @@
+numpy>=1.26.4
+pandas>=2.1.4
+scipy>=1.11.4
+neurokit2>=0.2.8
+matplotlib>=3.8.2
+scikit-learn>=1.4.0
+seaborn>=0.13.0
+tqdm>=4.66.1
